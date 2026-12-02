@@ -1,0 +1,85 @@
+{
+  "stats": {
+    "reviews": 3914,
+    "average_rating": 2.99,
+    "sentiment_share": {
+      "negative": 0.458,
+      "positive": 0.338,
+      "neutral": 0.204
+    },
+    "intent_share": {
+      "complaint": 0.487,
+      "praise": 0.352,
+      "return_or_service": 0.088,
+      "other": 0.073
+    },
+    "emotion_share": {
+      "disappointment": 0.296,
+      "satisfaction": 0.275,
+      "frustration": 0.146,
+      "neutral": 0.114,
+      "anger": 0.091,
+      "excitement": 0.071,
+      "confusion": 0.007
+    },
+    "severity_share": {
+      "none": 0.292,
+      "medium": 0.253,
+      "high": 0.25,
+      "low": 0.205
+    },
+    "top_aspects_overall": {
+      "design": 1542,
+      "durability": 1394,
+      "build_quality": 1221,
+      "fit": 1130,
+      "ease_of_use": 753,
+      "charging": 652,
+      "price_value": 610,
+      "display": 610
+    },
+    "top_aspects_in_negative_reviews": {
+      "durability": 821,
+      "build_quality": 513,
+      "design": 480,
+      "fit": 433,
+      "display": 325,
+      "price_value": 233,
+      "ease_of_use": 213,
+      "charging": 205
+    },
+    "photo_reviews": 2400,
+    "photo_defect_share": 0.46,
+    "high_severity_return_requests": 186,
+    "share_needing_human_review": 0.331
+  },
+  "summary": {
+    "headline": "Portfolio quality analysis of 3,914 Cell Phones & Accessories reviews shows an average rating of 2.99 with significant negative sentiment.",
+    "key_findings": [
+      "Negative sentiment accounts for 45.8% of reviews while positive sentiment is at 33.8%.",
+      "Complaints represent 48.7% of customer intent, driven heavily by disappointment at 29.6%.",
+      "High and medium severity issues combined impact 50.3% of the analyzed review base.",
+      "Photo defects are present in 46.0% of the 2,400 photo reviews.",
+      "A total of 33.1% of reviews require human review due to complex issues."
+    ],
+    "top_issues": [
+      {
+        "issue": "Durability failures in negative reviews",
+        "evidence": "Durability is cited as a problem in 821 negative reviews.",
+        "recommended_action": "Audit manufacturing materials and stress-test core structural components."
+      },
+      {
+        "issue": "Build quality defects",
+        "evidence": "Build quality appears in 513 negative reviews.",
+        "recommended_action": "Strengthen factory quality control gates before final packaging."
+      },
+      {
+        "issue": "Design flaws and poor fit",
+        "evidence": "Design is flagged in 480 negative reviews and fit in 433 negative reviews.",
+        "recommended_action": "Re-evaluate product dimensions and tolerance specifications with engineering."
+      }
+    ],
+    "quality_risks": "High severity issues affect 25.0% of reviews, and 186 high severity return requests indicate critical product failures requiring immediate mitigation.",
+    "customer_experience_note": "Customer experience is severely impacted by frustration and disappointment, which together make up 44.2% of emotional responses."
+  }
+}

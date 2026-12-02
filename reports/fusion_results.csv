@@ -1,0 +1,41 @@
+task,model,subset,n,accuracy,macro_f1
+sentiment,text_finetuned,all test reviews,588,0.8299319727891157,0.7949509097310977
+sentiment,text_finetuned,test reviews with photo,357,0.8263305322128851,0.7872777571446257
+sentiment,image_only,all test reviews,588,0.44047619047619047,0.4002964357954942
+sentiment,image_only,test reviews with photo,357,0.5070028011204482,0.4694864745369796
+sentiment,text_frozen,all test reviews,588,0.673469387755102,0.632192307382566
+sentiment,text_frozen,test reviews with photo,357,0.6722689075630253,0.6346735723047566
+sentiment,early_fusion,all test reviews,588,0.6717687074829932,0.619339712176747
+sentiment,early_fusion,test reviews with photo,357,0.6974789915966386,0.6533037932075436
+sentiment,late_fusion,all test reviews,588,0.8299319727891157,0.7949509097310977
+sentiment,late_fusion,test reviews with photo,357,0.8263305322128851,0.7872777571446257
+intent,text_finetuned,all test reviews,588,0.8707482993197279,0.7344254355400697
+intent,text_finetuned,test reviews with photo,357,0.8823529411764706,0.7563986278271992
+intent,image_only,all test reviews,588,0.467687074829932,0.2994961444223456
+intent,image_only,test reviews with photo,357,0.5154061624649859,0.3289954213980825
+intent,text_frozen,all test reviews,588,0.6700680272108843,0.472901464071588
+intent,text_frozen,test reviews with photo,357,0.6582633053221288,0.4573352615694165
+intent,early_fusion,all test reviews,588,0.6819727891156463,0.44839714278503956
+intent,early_fusion,test reviews with photo,357,0.6638655462184874,0.4269721716225937
+intent,late_fusion,all test reviews,588,0.8707482993197279,0.7323954287047997
+intent,late_fusion,test reviews with photo,357,0.8823529411764706,0.7550859966628161
+emotion,text_finetuned,all test reviews,588,0.6564625850340136,0.523016562360719
+emotion,text_finetuned,test reviews with photo,357,0.6694677871148459,0.5302611543261094
+emotion,image_only,all test reviews,588,0.27721088435374147,0.1668539258828672
+emotion,image_only,test reviews with photo,357,0.3165266106442577,0.19028680039869833
+emotion,text_frozen,all test reviews,588,0.47959183673469385,0.35257418547789793
+emotion,text_frozen,test reviews with photo,357,0.453781512605042,0.3264187981851731
+emotion,early_fusion,all test reviews,588,0.4744897959183674,0.3251268903286911
+emotion,early_fusion,test reviews with photo,357,0.46218487394957986,0.30715523630560543
+emotion,late_fusion,all test reviews,588,0.6649659863945578,0.5266409930772581
+emotion,late_fusion,test reviews with photo,357,0.6750700280112045,0.5312636826016484
+severity,text_finetuned,all test reviews,588,0.6785714285714286,0.6731583827817913
+severity,text_finetuned,test reviews with photo,357,0.680672268907563,0.6799419004577567
+severity,image_only,all test reviews,588,0.33503401360544216,0.3305324131654664
+severity,image_only,test reviews with photo,357,0.3753501400560224,0.37194840462561973
+severity,text_frozen,all test reviews,588,0.5459183673469388,0.5369189820991883
+severity,text_frozen,test reviews with photo,357,0.5378151260504201,0.5388920940966276
+severity,early_fusion,all test reviews,588,0.5238095238095238,0.5104317950250781
+severity,early_fusion,test reviews with photo,357,0.5266106442577031,0.5235739603623875
+severity,late_fusion,all test reviews,588,0.6785714285714286,0.6733827419807457
+severity,late_fusion,test reviews with photo,357,0.6862745098039216,0.6857981123259043

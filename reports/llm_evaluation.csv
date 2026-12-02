@@ -1,0 +1,7 @@
+check,reviews_checked,pass_rate
+no_photo_rule,12,1.0
+human_review_rule,20,1.0
+high_severity_rule,18,0.944
+calm_positive_rule,5,1.0
+length_rule,40,1.0
+valid_json_schema,40,1.0

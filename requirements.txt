@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+transformers==5.22.1
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+pillow==11.3.0
+joblib==1.6.0
+pydantic==2.14.2
+google-genai==2.12.1
+requests==2.32.4
+huggingface_hub==1.33.0
+fastapi
+uvicorn
+python-multipart
+streamlit

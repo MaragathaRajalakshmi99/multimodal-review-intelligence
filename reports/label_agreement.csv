@@ -1,0 +1,5 @@
+label,accuracy,cohen_kappa,rows_changed_by_human
+sentiment,0.92,0.868,8
+intent,0.94,0.9,6
+emotion,0.91,0.876,9
+severity,0.95,0.932,5
